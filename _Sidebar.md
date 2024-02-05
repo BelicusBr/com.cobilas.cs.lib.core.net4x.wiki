@@ -1,4 +1,10 @@
 # Cobilas Core [NuGet](https://www.nuget.org/packages/Cobilas.Core.Net4x) and [NPM](https://www.npmjs.com/package/com.cobilas.unity.core.net4x)
+- Cobilas
+- - [TypeUtilitarian](TypeUtilitarian)
+- - Collections
+- - - [ArrayManipulation](ArrayManipulation)
+- - - - [Insert](ArrayManipulation#insert)
+- - - - [AddNon_Existing](ArrayManipulation#addnon_existing)
 - [Json](Json)
 - - [JsonContractResolver](Json#jsoncontractresolver)
 - [ATLF](ATLF)
@@ -7,9 +13,3 @@
 - - [Encoders And Decoders](ATLF#encoders-and-decoders)
 - - - [Creating A Custom encoding Class](ATLF#creating-a-custom-encoding-class)
 - - - [Creating A Custom decoding Class](ATLF#creating-a-custom-decoding-class)
-- Cobilas
-- - [TypeUtilitarian](TypeUtilitarian)
-- - Collections
-- - - [ArrayManipulation](ArrayManipulation)
-- - - - [Insert](ArrayManipulation#insert)
-- - - - [AddNon_Existing](ArrayManipulation#addnon_existing)
