@@ -1,6 +1,6 @@
 # [TypeUtilitarian](TypeUtilitarian).GetType(string) Method
 ## Definition
-Namespace: Cobilas<br><br>
+Namespace: [Cobilas](Home#namespaces)<br><br>
 Get all assemblies for the current domain.
 
 ### Returns

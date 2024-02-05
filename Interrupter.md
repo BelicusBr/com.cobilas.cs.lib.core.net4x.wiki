@@ -1,6 +1,6 @@
 # [Interrupter](Home) struct
 ## Definition
-Namespace: Cobilas<br><br>
+Namespace: [Cobilas](Home#namespaces)<br><br>
 Represents a list of switches.
 ## Constructors
 | | |

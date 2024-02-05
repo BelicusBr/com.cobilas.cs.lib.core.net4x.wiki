@@ -1,6 +1,6 @@
 # [TypeUtilitarian](TypeUtilitarian).GetTypes() Method
 ## Definition
-Namespace: Cobilas<br><br>
+Namespace: [Cobilas](Home#namespaces)<br><br>
 Get all types of assembly.
 
 ### Returns

@@ -1,6 +1,6 @@
 # [TypeUtilitarian](Home) static class
 ## Definition
-Namespace: Cobilas<br><br>
+Namespace: [Cobilas](Home#namespaces)<br><br>
 
 Utility static class to obtain type or assembly.
 ## Methods
