@@ -1,0 +1,20 @@
+# [Interrupter](Home) struct
+## Definition
+Namespace: Cobilas<br><br>
+Represents a list of switches.
+## Constructors
+| | |
+|---|---|
+| Interrupter(int, bool) | Only one switch specifying the index will be used, the others will remain at false value. |
+| Interrupter(int) | Only one switch specifying the index will be used, the others will remain at false value. |
+## Properties
+| | |
+|---|---|
+| CurrentIndex | Returns the current switch index. |
+| UseASwitch | This property allows the exchange of a single switch for multiple switches and vice versa. |
+| this[int] | Gets or sets a switch when specifying an index. |
+## Methods
+| | |
+|---|---|
+| ToString() | Returns a text representation of the object. |
+| Dispose() | Resource disposal. |

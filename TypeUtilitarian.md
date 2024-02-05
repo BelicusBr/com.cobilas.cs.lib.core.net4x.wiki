@@ -1,4 +1,4 @@
-# TypeUtilitarian static class
+# [TypeUtilitarian](Home) static class
 ## Definition
 Namespace: Cobilas<br><br>
 
