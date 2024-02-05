@@ -3,6 +3,8 @@
 - Cobilas
 - - [TypeUtilitarian](TypeUtilitarian)
 - - [Interrupter](Interrupter)
+- - Collections
+- - - [ArrayManipulation](ArrayManipulation)
 ### Descripition
 Cobilas Core Net4x is a utility library for CSharp.
 

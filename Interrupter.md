@@ -2,11 +2,15 @@
 ## Definition
 Namespace: [Cobilas](Home#namespaces)<br><br>
 Represents a list of switches.
+```c#
+[Serializable]
+public struct Interrupter : IDisposable
+```
 ## Constructors
 | | |
 |---|---|
-| Interrupter(int, bool) | Only one switch specifying the index will be used, the others will remain at false value. |
-| Interrupter(int) | Only one switch specifying the index will be used, the others will remain at false value. |
+| [Interrupter(int, bool)](Interrupter.constructor#interrupterint-bool) | Only one switch specifying the index will be used, the others will remain at false value. |
+| [Interrupter(int)](Interrupter.constructor#interrupterint) | Only one switch specifying the index will be used, the others will remain at false value. |
 ## Properties
 | | |
 |---|---|
