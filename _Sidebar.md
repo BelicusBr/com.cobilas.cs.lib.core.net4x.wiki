@@ -8,7 +8,7 @@
 - - - [Creating A Custom encoding Class](ATLF#creating-a-custom-encoding-class)
 - - - [Creating A Custom decoding Class](ATLF#creating-a-custom-decoding-class)
 - Cobilas
-- - [TypeUtilitarian](TypeUtilitarian)
+- - [TypeUtilitarian](_TypeUtilitarian/TypeUtilitarian)
 - - Collections
 - - - [ArrayManipulation](ArrayManipulation)
 - - - - [Insert](ArrayManipulation#insert)
