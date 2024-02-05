@@ -9,5 +9,5 @@ Utility static class to obtain type or assembly.
 |---|---|
 | [GetTypes()](GetTypes) | Get all types of assembly. |
 | [TypeExist(string)](TypeExist) | Checks if the type exists. |
-| [GetType(string)](GetType.md) | Get a specific type. |
-| [GetAssemblies()](GetAssemblies.md) | Get all assemblies for the current domain. |
+| [GetType(string)](GetType) | Get a specific type. |
+| [GetAssemblies()](GetAssemblies) | Get all assemblies for the current domain. |
